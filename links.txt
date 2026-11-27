@@ -4,13 +4,13 @@ Video presentation (Google Drive, shared as "Anyone with the link - Viewer"):
 <PASTE GOOGLE DRIVE LINK HERE>
 
 Deployed application (interactive API, Swagger UI):
-https://<YOUR-SERVICE>.onrender.com/docs
+https://csci341-conference-review.onrender.com/docs
 
 Demo-account credentials:
 None - the assignment does not require authentication.
 
 Optional: restore the seed data
-POST https://<YOUR-SERVICE>.onrender.com/admin/reset-database
+POST https://csci341-conference-review.onrender.com/admin/reset-database
 Header  X-Reset-Token: <PASTE RESET_TOKEN FROM RENDER - ENVIRONMENT>
 
 Note: the free Render instance sleeps after 15 minutes without traffic;
