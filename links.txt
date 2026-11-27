@@ -1,7 +1,7 @@
 CSCI 341 Assignment 3 - links
 
 Video presentation (Google Drive, shared as "Anyone with the link - Viewer"):
-<PASTE GOOGLE DRIVE LINK HERE>
+https://drive.google.com/file/d/1RNonfj0ps1JhHocbGftS7iYTrmc9O8BO/view?usp=sharing
 
 Deployed application (interactive API, Swagger UI):
 https://csci341-conference-review.onrender.com/docs
@@ -11,7 +11,7 @@ None - the assignment does not require authentication.
 
 Optional: restore the seed data
 POST https://csci341-conference-review.onrender.com/admin/reset-database
-Header  X-Reset-Token: <PASTE RESET_TOKEN FROM RENDER - ENVIRONMENT>
+Header  X-Reset-Token: available from the author on request
 
 Note: the free Render instance sleeps after 15 minutes without traffic;
 the first request after that can take up to a minute.

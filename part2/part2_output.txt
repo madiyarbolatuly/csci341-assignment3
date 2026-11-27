@@ -1,8 +1,8 @@
 CSCI 341 Assignment 3 - Part 2 output
-Run at        : 2026-11-24 13:47:19
-Database      : postgresql+psycopg://postgres:***@localhost:5432/conference_db
-Server        : PostgreSQL 16.15 (Ubuntu 16.15-0ubuntu0.24.04.1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, 64-bit
-Python        : 3.13.18   SQLAlchemy: 2.1.9
+Run at        : 2026-11-27 21:48:38
+Database      : postgresql+psycopg://neondb_owner:***@ep-small-forest-bgsyfumj-pooler.c-9.eu-central-1.aws.neon.tech/neondb?channel_binding=require&sslmode=require
+Server        : PostgreSQL 17.12 (82f091e) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+Python        : 3.15.2   SQLAlchemy: 2.1.9
 
 ====================================================================================================
 TASK 1  CREATE STATEMENTS - tables and required constraints (sql/01_schema.sql)
